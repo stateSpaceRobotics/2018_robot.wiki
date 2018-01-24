@@ -1,0 +1,2 @@
+# Stage_sim
+This package contains all of the Stage assets and launch files needed for the Stage simulation environment for the robot. It contains multiple environments for testing individual robots and the entire robotic system.
